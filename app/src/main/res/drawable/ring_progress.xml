@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- 灰色轨道整环 -->
+    <path
+        android:strokeColor="#E6E8EC"
+        android:strokeWidth="7"
+        android:fillColor="#00000000"
+        android:pathData="M50,8 A42,42 0 1 1 49.9,8" />
+    <!-- 蓝色进度弧（约 1/3 圈） -->
+    <path
+        android:strokeColor="#4C8DFF"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M50,8 A42,42 0 0 1 86,62" />
+</vector>

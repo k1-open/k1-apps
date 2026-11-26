@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/translateRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:orientation="vertical"
+    tools:context=".TranslateActivity">
+
+    <!-- ========== 顶部标题栏 ========== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="12dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="14dp">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:text="@string/back"
+            android:textColor="#FF000000"
+            android:textSize="20sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/feature_translate"
+            android:textColor="#FF000000"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- 右侧占位，保持标题居中 -->
+        <View
+            android:layout_width="36dp"
+            android:layout_height="1dp" />
+    </LinearLayout>
+
+    <!-- ========== 眼镜连接状态 ========== -->
+    <TextView
+        android:id="@+id/tvBleState"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:paddingTop="2dp"
+        android:text="眼镜未连接"
+        android:textColor="#FF999999"
+        android:textSize="12sp" />
+
+    <!-- ========== 语言方向选择 ========== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingStart="20dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="20dp">
+
+        <TextView
+            android:id="@+id/tvSourceLang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_input"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp"
+            android:text="@string/lang_zh"
+            android:textColor="#FF000000"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvSwapLang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/bg_icon_circle"
+            android:padding="6dp"
+            android:text="@string/lang_swap"
+            android:textColor="#FF1A1A1A"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/tvTargetLang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_input"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp"
+            android:text="@string/lang_en"
+            android:textColor="#FF000000"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- ========== 原文输入区 ========== -->
+    <EditText
+        android:id="@+id/etSourceText"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:background="@drawable/bg_input"
+        android:gravity="top|start"
+        android:hint="@string/hint_source_text"
+        android:inputType="textMultiLine"
+        android:maxLines="6"
+        android:padding="14dp"
+        android:textColor="#FF000000"
+        android:textColorHint="#FFBBBBBB"
+        android:textSize="15sp" />
+
+    <!-- ========== 手动翻译按钮（说「翻译 xxx」会自动翻，这里是兜底） ========== -->
+    <Button
+        android:id="@+id/btnTranslate"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="20dp"
+        android:background="@drawable/button_background"
+        android:stateListAnimator="@null"
+        android:text="@string/action_translate"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+
+    <!-- ========== 译文输出区 ========== -->
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="20dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_add_card"
+        android:gravity="top|start"
+        android:padding="14dp"
+        android:textColor="#FF333333"
+        android:textSize="15sp"
+        android:visibility="invisible" />
+
+</LinearLayout>

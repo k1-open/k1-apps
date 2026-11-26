@@ -1,0 +1,31 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# ===== 密钥与签名（绝不能提交） =====
+/secrets.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.bks
+
+# ===== 本地产物与日志 =====
+*.apk
+*.aab
+build_log.txt
+/app/build
+/server/*.log
+/server/__pycache__/
+__pycache__/
+
+server/.env
+server/.venv/
+server/models/

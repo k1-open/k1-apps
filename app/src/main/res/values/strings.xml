@@ -1,0 +1,189 @@
+<resources>
+    <string name="app_name">glassesApp</string>
+    <string name="brand_name">DEEPLUM</string>
+    <string name="profile_perfect">完善信息</string>
+    <string name="avatar_desc">头像</string>
+    <string name="add_device_hint">请添加设备。</string>
+    <string name="add_device_action">添加</string>
+    <string name="ble_scanning">正在扫描 K1 眼镜…</string>
+    <string name="ble_found_connecting">发现 K1，正在连接…</string>
+    <string name="ble_connected">眼镜已连接</string>
+    <string name="ble_disconnected">眼镜未连接</string>
+    <string name="ble_disconnect">断开</string>
+    <string name="ble_off">请先开启手机蓝牙</string>
+    <string name="ble_no_permission">需要蓝牙/位置权限才能连接眼镜</string>
+    <string name="ble_not_found">未扫描到 K1 眼镜，请确认设备已开机并靠近</string>
+    <string name="feature_translate">翻译</string>
+    <string name="feature_navigation">导航</string>
+    <string name="feature_transcribe">转录</string>
+    <string name="feature_teleprompter">提词</string>
+    <string name="feature_ai">AI 助手</string>
+    <string name="feature_todo">待办</string>
+
+    <!-- 登录界面 -->
+    <string name="login_title">登录</string>
+    <string name="login_subtitle">登录或注册，开始使用</string>
+    <string name="username">用户名</string>
+    <string name="hint_username">请输入用户名</string>
+    <string name="email">邮箱</string>
+    <string name="hint_email">请输入邮箱</string>
+    <string name="phone">电话号码</string>
+    <string name="hint_phone">请输入电话号码</string>
+    <string name="password">密码</string>
+    <string name="hint_password">请输入密码</string>
+    <string name="action_login">登录</string>
+    <string name="action_register">注册</string>
+    <string name="login_need_password">请输入密码</string>
+    <string name="login_failed">用户名或密码不正确</string>
+    <string name="login_ok">登录成功</string>
+    <string name="register_ok">注册成功</string>
+    <string name="register_failed">注册失败，请重试</string>
+    <string name="username_check_ok">用户名可用</string>
+    <string name="username_exists_hint">该用户名已存在，可直接登录</string>
+    <string name="username_check_taken">该用户名已被注册，请更换</string>
+    <string name="username_check_empty">请输入用户名</string>    <string name="msg_register_success">注册成功，请登录</string>
+    <string name="msg_login_success">登录成功</string>
+    <string name="msg_login_fail">用户名或密码错误</string>
+    <string name="msg_fields_empty">请填写完整信息</string>
+    <string name="msg_email_invalid">邮箱格式不正确</string>
+    <string name="msg_phone_invalid">电话号码格式不正确</string>
+    <string name="msg_username_taken">用户名已被注册，无法注册</string>
+
+    <!-- 翻译界面 -->
+    <string name="back">←</string>
+    <string name="lang_zh">中文</string>
+    <string name="lang_en">英语</string>
+    <string name="lang_swap">⇄</string>
+    <string name="hint_source_text">请输入要翻译的内容</string>
+    <string name="action_translate">翻译</string>
+
+    <!-- 导航界面（整合 deepseekXunFei 高德导航） -->
+    <string name="nav_loc_idle">未定位</string>
+    <string name="nav_loc_ready">已定位</string>
+    <string name="nav_loc_fail">定位失败，请检查定位权限</string>
+    <string name="nav_dest_hint">输入目的地，如：深圳北站</string>
+    <string name="nav_search">搜索导航</string>
+    <string name="nav_go_home">回家</string>
+    <string name="nav_go_work">回公司</string>
+    <string name="nav_where_ami">我在哪</string>
+    <string name="nav_tip">支持：导航到XX / 去XX / 附近的XX / 回家 / 回公司 / 退出导航</string>
+    <string name="nav_result_title">搜索结果</string>
+    <string name="nav_status_ready">输入目的地开始导航</string>
+    <string name="nav_unknown">未能识别出明确地址，请换个说法试试</string>
+    <string name="nav_invalid">地址无效，请重新输入</string>
+    <string name="nav_exit_ok">已向高德发送退出导航指令</string>
+    <string name="nav_continue_ok">已向高德发送继续导航指令</string>
+
+    <!-- 待办界面 -->
+    <string name="todo_title">待办</string>
+    <string name="todo_subtitle">把今天，过得有条理</string>
+    <string name="todo_date">2026年10月17日 周六</string>
+    <string name="todo_progress">今日进度</string>
+    <string name="todo_done">已完成</string>
+    <string name="todo_remain">还剩%1$d件事，慢慢来</string>
+    <string name="todo_tab_all">全部</string>
+    <string name="todo_tab_todo">待办</string>
+    <string name="todo_tab_done">已完成</string>
+    <string name="todo_next">接下来</string>
+    <string name="todo_done_group">已完成</string>
+    <string name="todo_priority">高优先级</string>
+    <string name="todo_collapse">收起</string>
+    <!-- 新增任务界面 -->
+    <string name="add_page_title">快捷新增任务</string>
+    <string name="add_page_subtitle">先记下来，再慢慢安排</string>
+    <string name="add_top_tag">新任务</string>
+    <string name="add_field_title">任务标题</string>
+    <string name="add_title_hint">记下要做的事…</string>
+    <string name="add_field_desc">描述</string>
+    <string name="add_desc_hint">补充一点细节（可不填）</string>
+    <string name="add_count">%1$d / 200</string>
+    <string name="add_section_schedule">任务安排</string>
+    <string name="add_row_date">日期</string>
+    <string name="add_row_time">时间</string>
+    <string name="add_row_project">所属项目</string>
+    <string name="add_row_priority">优先级</string>
+    <string name="add_row_tag">标签</string>
+    <string name="add_row_reminder">提醒</string>
+    <string name="add_row_repeat">重复</string>
+    <string name="add_value_unset_date">未设置日期</string>
+    <string name="add_value_unset_time">未设置时间</string>
+    <string name="add_value_no_tag">添加标签</string>
+    <string name="add_value_no_reminder">不提醒</string>
+    <string name="add_value_no_repeat">不重复</string>
+    <string name="add_section_preview">任务预览</string>
+    <string name="add_preview_empty">还没有任务内容</string>
+    <string name="add_preview_pending">待添加</string>
+    <string name="add_confirm">确认添加</string>
+    <string name="add_confirm_sub">添加到待办，随时可调整</string>
+
+    <!-- 编辑任务（与新增共用同一页面） -->
+    <string name="add_page_title_edit">编辑任务</string>
+    <string name="add_page_subtitle_edit">改一改，再保存</string>
+    <string name="add_top_tag_edit">编辑中</string>
+    <string name="add_confirm_edit">保存修改</string>
+    <string name="add_confirm_sub_edit">改动会立即保存到待办</string>
+    <string name="add_preview_pending_edit">待保存</string>
+    <string name="add_save_failed">保存失败：%1$s</string>
+    <string name="add_footer_note">仅保存在本机，暂不同步</string>
+    <string name="add_default_project">生活</string>
+    <string name="add_default_tag">生活</string>
+    <string name="add_priority_normal">普通优先</string>
+    <string name="add_priority_high">高优先级</string>
+    <string name="add_need_title">先写一下任务标题</string>
+    <string name="add_saved">已添加到待办</string>
+    <string name="add_no_date">无日期</string>
+
+    <!-- 提醒：自定义时间 -->
+    <string name="add_value_custom_time">自定义时间…</string>
+    <string name="add_reminder_today">今天</string>
+    <string name="add_reminder_tomorrow">明天</string>
+
+    <!-- 已完成任务：只读详情 -->
+    <string name="detail_title">任务详情</string>
+    <string name="detail_badge_done">已完成</string>
+    <string name="detail_row_tag">标签</string>
+    <string name="detail_close">知道了</string>
+    <string name="detail_done_at">完成于 %1$s</string>
+    <string name="detail_none">—</string>
+    <string name="detail_readonly_toast">已完成任务只能查看，不能修改</string>
+
+    <!-- 待办风格底部面板 -->
+    <string name="sheet_cancel">取消</string>
+    <string name="sheet_ok">确定</string>
+    <string name="sheet_input_hint">输入内容</string>
+
+    <!-- AI 助手页面 -->
+    <string name="ai_page_title">AI 助手</string>
+    <string name="ai_page_subtitle">智能对话助手</string>
+    <string name="ai_new_chat">新建对话</string>
+    <string name="ai_new_chat_title">新对话</string>
+    <string name="ai_recent_chat">最近对话</string>
+    <string name="ai_clear">清空</string>
+    <string name="ai_input_hint">输入你的问题…</string>
+    <string name="ai_send">发送</string>
+    <string name="ai_greeting">你好，我是 AI 助手，可以帮你梳理今天要做的事，也能陪你聊思路。</string>
+    <string name="ai_chat_wsl">WSL 环境调试</string>
+    <string name="ai_chat_lvgl">LVGL 界面开发</string>
+    <string name="ai_chat_voice">车载语音方案</string>
+    <string name="ai_empty">这一栏还是空的，说点什么吧</string>
+    <string name="ai_not_ready">这个入口暂未接入，先只做了界面</string>
+    <string name="ai_web_search">联网搜索</string>
+    <string name="ai_thinking">深度思考</string>
+    <string name="ai_thinking_hint">正在思考…</string>
+    <string name="ai_thinking_title">思考过程</string>
+    <string name="ai_cancel">取消</string>
+    <string name="ai_delete">删除</string>
+    <string name="ai_delete_chat">删除这个对话？</string>
+    <string name="ai_delete_chat_desc">删除后这个对话里的消息会一起清掉，无法恢复。</string>
+    <string name="ai_cleared">已清空当前对话</string>
+    <string name="ai_msg_load_fail">对话加载失败</string>
+    <string name="ai_session_create_fail">新建对话失败，稍后再试</string>
+    <string name="ai_wait_reply">等这条回答回来再问下一条</string>
+    <string name="ai_model_empty">模型这次没有返回内容，换个说法再试</string>
+    <string name="ai_sources">参考来源</string>
+    <string name="ai_sources_count">参考来源 · %1$d 条</string>
+    <string name="ai_searching_hint">正在联网搜索…</string>
+    <string name="ai_search_thinking_hint">正在搜索并思考…</string>
+    <string name="ai_open_link_fail">打不开这个链接，可能没有可用的浏览器</string>
+    <string name="ai_searched_note">已联网搜索</string>
+</resources>

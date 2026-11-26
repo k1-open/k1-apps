@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 抽屉里的一条会话记录：标题 + 删除 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rowChat"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="2dp"
+    android:background="?attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="12dp"
+    android:paddingTop="6dp"
+    android:paddingEnd="4dp"
+    android:paddingBottom="6dp">
+
+    <ImageView
+        android:id="@+id/ivRowIcon"
+        android:layout_width="17dp"
+        android:layout_height="17dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_chat"
+        android:tint="#FF8C97A8" />
+
+    <TextView
+        android:id="@+id/tvRowTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#FF1A2430"
+        android:textSize="14sp" />
+
+    <ImageView
+        android:id="@+id/btnRowDelete"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/ai_delete"
+        android:padding="8dp"
+        android:src="@drawable/ic_trash"
+        android:tint="#FFA9B4C4" />
+</LinearLayout>
